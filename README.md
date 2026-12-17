@@ -1,126 +1,133 @@
-# 👨‍💻 Nicolas Cardoso Borgesz
+# Nicolas Cardoso Borgesz
 
-### Desenvolvedor de Software Júnior | Desenvolvimento Web | Python | Automação de Processos
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:155E75,100:00B4D8&height=180&section=header&text=NICOLAS%20BORGESZ&fontSize=38&fontColor=ffffff](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:155E75,100:00B4D8\&height=180\&section=header\&text=NICOLAS%20BORGESZ\&fontSize=38\&fontColor=ffffff)" width="100%" />
+\</p>
 
-**Building solutions. Automating processes. Connecting technology and people.**
+\<p align="center">
+&#x20; \<strong>Software Development • Web Development • Python • Automation\</strong>
+\</p>
 
-Olá! Seja bem-vindo ao meu perfil! Sou Nicolas Cardoso Borgesz, desenvolvedor júnior com foco na criação de aplicações, sistemas web e soluções de automação. Utilizo a tecnologia para transformar necessidades reais em ferramentas práticas, funcionais e organizadas.
-
----
-
-## 🚀 Sobre mim
-
-Sou um profissional em transição de carreira para a área de Tecnologia da Informação, desenvolvendo projetos próprios e soluções aplicadas a problemas reais de negócios e operações.
-
-Tenho interesse em desenvolvimento de software, suporte técnico, análise de sistemas e automação de processos.
-
-Minha abordagem combina aprendizado contínuo, resolução de problemas e desenvolvimento prático, buscando criar soluções que possam ser utilizadas em ambientes profissionais.
-
-- 💻 Desenvolvimento de aplicações web e sistemas.
-- 🐍 Programação com Python e automação de tarefas.
-- 🌐 Desenvolvimento com HTML, CSS e JavaScript.
-- 🗄️ Integração com bancos de dados e organização de informações.
-- ⚙️ Desenvolvimento de ferramentas para gestão e processos operacionais.
-- 📚 Aprendizado contínuo em Java, desenvolvimento de software e tecnologia.
+\<p align="center">
+&#x20; Building Solutions. Automating Processes. Transforming Ideas into Technology.
+\</p>
 
 ---
 
-## 🛠️ Projetos em Destaque
+## Hello! I'm Nicolas Borgesz
 
-### 💻 Desenvolvimento de Software e Sistemas
+I'm a Junior Software Developer focused on building applications, web systems, and automation solutions.
 
-- **[HelpDesk N1 — Central de Suporte Técnico](https://github.com/nicolaszborgesz-coder/HelpDesk-N1-Central-de-Suporte)**  
-  Sistema de gerenciamento de chamados desenvolvido com Python, Flask e SQLite, simulando uma central de suporte técnico de primeiro nível.
+I develop practical projects to solve real-world problems, improve workflows, and explore how technology can make everyday processes more efficient.
 
-- **[Pixel do Saber | Gestões](https://github.com/nicolaszborgesz-coder)**  
-  Desenvolvimento de sistema de gestão com funcionalidades de controle de produtos, estoque, compras, produção, vendas e financeiro.
-
-- **[Inglês com OCO — Portal Educacional](https://portal-super-oco.onrender.com/)**  
-  Plataforma educacional com áreas para alunos, professores e administração, recursos de aprendizagem e integração com ferramentas digitais.
-
-### ⚙️ Automação e Soluções Empresariais
-
-- **[Mercon — Portal Inteligente](https://github.com/nicolaszborgesz-coder)**  
-  Projeto voltado à automação de processos contábeis, leitura de arquivos XML de notas fiscais, conferência de informações e geração de relatórios.
-
-- **[Controle de Avanço Físico — Reforma de Fornos Industriais](https://github.com/nicolaszborgesz-coder/controle-avanco-fornos-industriais)**  
-  Sistema desenvolvido com Python, Flask e SQLite para acompanhamento de etapas, cronograma e indicadores de avanço físico de atividades industriais.
-
-### 🌐 Desenvolvimento Web
-
-- **[Portfólio Pessoal](https://nicolaszborgesz-coder.github.io/Portfolio/)**  
-  Página profissional para apresentação de projetos, conhecimentos técnicos e trajetória na tecnologia.
-
-- **[Calculadora Web](https://github.com/nicolaszborgesz-coder)**  
-  Aplicação desenvolvida para praticar lógica de programação e desenvolvimento com tecnologias web.
+My journey in technology is driven by continuous learning, hands-on development, and the ambition to build a solid career in the IT industry.
 
 ---
 
-## 💻 Tech Stack
+## TECHNOLOGIES
 
-### Linguagens de programação
-- Python
-- Java
-- JavaScript
+### Programming Languages
 
-### Desenvolvimento Web
-- HTML5
-- CSS3
-- JavaScript
-- Flask
-- Bootstrap
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js](https://skillicons.dev/icons?i=python,java,js)" />
+\</p>
 
-### Banco de dados
-- SQLite
-- SQL — em desenvolvimento
+### Web Development
 
-### Ferramentas e tecnologias
-- Git e GitHub
-- Visual Studio Code
-- Linux
-- Windows
-- Render
-- Excel e automação de planilhas
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,flask,bootstrap](https://skillicons.dev/icons?i=html,css,js,flask,bootstrap)" />
+\</p>
 
----
+### Databases
 
-## 🎓 Formação e Certificações
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=sqlite,postgres](https://skillicons.dev/icons?i=sqlite,postgres)" />
+\</p>
 
-- **Java I — IFRS:** 40 horas.
-- **Java II e III — IFRS:** estudos e formação complementar.
-- **Python Básico — Fundação Bradesco:** 18 horas.
-- **HTML, CSS e JavaScript — Fundação Bradesco.**
-- **Bibliotecas Gráficas e Jogos Digitais — IFRS:** 20 horas.
+### Tools & Platforms
 
-Busco constantemente ampliar meus conhecimentos por meio de cursos, estudos independentes e projetos práticos.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,windows](https://skillicons.dev/icons?i=git,github,vscode,linux,windows)" />
+\</p>
 
 ---
 
-## 🎯 Objetivos profissionais
+## 💻 FEATURED PROJECTS
 
-Meu objetivo é construir uma carreira sólida na área de Tecnologia da Informação, contribuindo com equipes e empresas por meio do desenvolvimento de soluções tecnológicas.
+### 🖥️ HelpDesk N1 — Technical Support System
 
-Tenho interesse em oportunidades como:
+A ticket management system simulating a Level 1 Help Desk / Service Desk environment, including incident registration, ticket tracking, and support organization.
 
-- Desenvolvedor de Software Júnior.
-- Desenvolvedor Python Júnior.
-- Desenvolvedor RPA Júnior.
-- Analista de Suporte Técnico Júnior.
-- Assistente de Tecnologia da Informação.
+`Python` `Flask` `SQLite` `Chart.js`
 
-Estou aberto a novos desafios, projetos colaborativos e oportunidades de crescimento profissional.
+### 🏭 Industrial Furnace Progress Control
+
+A web application developed to monitor physical progress, project schedules, execution stages, and performance indicators in industrial furnace renovation projects.
+
+`Python` `Flask` `SQLite` `HTML` `CSS` `JavaScript`
+
+### 📊 Mercon — Intelligent Business Portal
+
+A business automation project focused on accounting workflows, electronic invoice XML processing, financial reconciliation, and report generation.
+
+`Python` `Flask` `SQLite` `Excel` `XML`
+
+### 🎓 Inglês com OCO — Educational Platform
+
+An educational platform with student, teacher, and administrator environments, learning resources, and digital tools.
+
+`Python` `Flask` `SQLite` `JavaScript`
+
+### ⚙️ Pixel do Saber | Gestões
+
+A business management system designed to organize products, inventory, purchases, production, sales, and financial operations.
+
+`Python` `Flask` `SQLite`
 
 ---
 
-## 🤝 Vamos nos conectar?
+## 🎓 EDUCATION & CERTIFICATIONS
 
-Estou disponível para trocar conhecimentos, colaborar em projetos e conhecer novas oportunidades na área de tecnologia.
+- Java I — IFRS (40 hours).
+- Java II and III — IFRS.
+- Python Basics — Fundação Bradesco (18 hours).
+- HTML, CSS and JavaScript — Fundação Bradesco.
+- Graphic Libraries and Digital Games — IFRS (20 hours).
 
-- 💼 **GitHub:** [github.com/nicolaszborgesz-coder](https://github.com/nicolaszborgesz-coder)
-- 🌐 **Portfólio:** [Acessar meu portfólio](https://nicolaszborgesz-coder.github.io/Portfolio/)
-
-📍 Barcarena — Pará, Brasil.
+I continuously expand my technical knowledge through professional courses, independent study, and practical software development.
 
 ---
 
-**"A tecnologia não transforma apenas processos. Ela cria novas possibilidades."**
+## 🎯 PROFESSIONAL GOALS
+
+My goal is to build a career in Information Technology, contributing to teams and organizations through software development, technical support, and process automation.
+
+Areas of interest:
+
+- Junior Software Developer.
+- Junior Python Developer.
+- Junior RPA Developer.
+- Junior IT Support Analyst.
+- Software and Business Process Automation.
+
+I am open to professional opportunities, collaborative projects, and new challenges in technology.
+
+---
+
+## 🤝 LET'S CONNECT
+
+Interested in technology, software development, or collaboration?
+
+Feel free to explore my projects and connect with me.
+
+\<p align="center">   \<a href="[https://github.com/nicolaszborgesz-coder](https://github.com/nicolaszborgesz-coder)">     \<img src="[https://img.shields.io/badge/GitHub-Nicolas%20Borgesz-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Nicolas%20Borgesz-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://nicolaszborgesz-coder.github.io/Portfolio/](https://nicolaszborgesz-coder.github.io/Portfolio/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-155E75?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-155E75?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   📍 Barcarena, Pará — Brazil \</p>
+
+\<p align="center">
+&#x20; \<strong>Technology is not just about writing code. It's about creating solutions.\</strong>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:155E75,100:00B4D8&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:155E75,100:00B4D8\&height=100\&section=footer)" width="100%" />
+\</p>
