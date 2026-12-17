@@ -2,7 +2,7 @@
 # Nicolas Cardoso Borges
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:155E75,100:00B4D8&height=180&section=header&text=NICOLAS%20BORGESZ&fontSize=38&fontColor=ffffff" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:155E75,100:00B4D8&height=180&section=header&text=NICOLASZ%20BORGESZ&fontSize=38&fontColor=ffffff" width="100%" />
 </p>
 
 <p align="center">
